@@ -1,0 +1,15 @@
+opencv-python
+torch
+torchvision
+numpy
+onnx
+onnxsim
+onnxruntime
+pandas
+tqdm
+tensorboardX
+scikit-learn
+face_recognition
+openpyxl
+Pillow
+Flask
